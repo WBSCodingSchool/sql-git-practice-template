@@ -14,4 +14,4 @@ SELECT count(*) FROM loans l LEFT JOIN members m ON m.member_id = l.member_ref W
 
 ## The rule on loans
 
-`fk_loans_member` refuses a loan whose `member_ref` is not a `member_id` in `members`.
+`fk_loans_member` rejects a loan whose `member_ref` is not a `member_id` in `members`.
